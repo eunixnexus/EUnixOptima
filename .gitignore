@@ -1,2 +1,33 @@
-git ignore file
-test/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# EUnixOptima runtime files
+.eunixoptima_cache/
+.ficus_cache/
+result/
+*.lp
+*.log
+
+# Input / result data (kept local, not uploaded)
+data/
+*.xlsx
+*.xls
+*.csv
+*.pkl
+# ...except the two synthetic example templates
+!microgrid_template.xlsx
+!household_template.xlsx
+
+# Office / editor / OS temp files
+~$*.xlsx
+.~lock.*
+*.swp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
